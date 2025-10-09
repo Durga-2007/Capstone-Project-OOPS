@@ -1,0 +1,34 @@
+GITHUB
+
+7/10/2025
+  
+ GITHUB
+Collaborate
+Pull Request
+Merge
+
+HOW TO PUSH AND PULL IN GITHUB 
+
+TO PUSH:
+fisrt create a new repo 
+next check git --version 
+next give git init
+next give git add
+next git commit -m "commit"
+next git remote add origin "URL"
+next git branch -m main
+next git push -u origin main
+
+TO PULL:
+first inoru git account la erunthu namma git account ku code ah fork pannikanum
+next ethavathu changes venum na pannitu
+commit changes kuduthu namma save pannikanum
+new pull request kudukanum
+next create pull request kuduthu
+confirm pull request kudukanum 
+so antha account ku request poirum
+
+
+
+
+
