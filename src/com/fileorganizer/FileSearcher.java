@@ -5,8 +5,8 @@ import java.util.*;
 
 public class FileSearcher {
 
-    public void searchMenu(List<File> files) {
-        Scanner sc = new Scanner(System.in);
+    
+    public void searchMenu(List<File> files, Scanner sc) {
         System.out.print("Enter keyword to search: ");
         String keyword = sc.nextLine().toLowerCase();
 

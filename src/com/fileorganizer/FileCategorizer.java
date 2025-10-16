@@ -5,7 +5,7 @@ import java.util.*;
 
 public class FileCategorizer {
 
-    // Method to categorize files by type
+    
     public Map<String, List<File>> categorizeFiles(List<File> files) {
         Map<String, List<File>> categorized = new HashMap<>();
 
@@ -18,7 +18,7 @@ public class FileCategorizer {
         return categorized;
     }
 
-    // Helper: Detect file type based on extension
+    
     private String getCategory(File f) {
         String name = f.getName().toLowerCase();
 

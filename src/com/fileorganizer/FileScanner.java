@@ -5,7 +5,7 @@ import java.util.*;
 
 public class FileScanner {
 
-    // Method to scan folder and collect all files
+    
     public List<File> scanFiles(File directory) {
         List<File> files = new ArrayList<>();
         scanRecursive(directory, files);
@@ -13,7 +13,6 @@ public class FileScanner {
         return files;
     }
 
-    // Recursive helper function
     private void scanRecursive(File dir, List<File> files) {
         File[] list = dir.listFiles();
         if (list == null) return;

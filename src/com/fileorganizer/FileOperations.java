@@ -6,8 +6,7 @@ import java.util.*;
 
 public class FileOperations {
 
-    public void manageFilesMenu(List<File> files) {
-        Scanner sc = new Scanner(System.in);
+    public void manageFilesMenu(List<File> files, Scanner sc) {
         System.out.println("\n1. Move File");
         System.out.println("2. Delete File");
         System.out.print("Enter your choice: ");

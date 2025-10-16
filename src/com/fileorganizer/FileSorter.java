@@ -5,8 +5,7 @@ import java.util.*;
 
 public class FileSorter {
 
-    public void sortMenu(List<File> files) {
-        Scanner sc = new Scanner(System.in);
+    public void sortMenu(List<File> files, Scanner sc) {
         System.out.println("\nSort by:");
         System.out.println("1. Name");
         System.out.println("2. Size");

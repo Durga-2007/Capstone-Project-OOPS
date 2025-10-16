@@ -14,18 +14,18 @@ public class Main {
         File directory = new File(path);
         if (!directory.exists() || !directory.isDirectory()) {
             System.out.println("Invalid directory path!");
+            scanner.close(); 
             return;
         }
 
-        // Step 1: Scan files
         FileScanner fileScanner = new FileScanner();
         List<File> files = fileScanner.scanFiles(directory);
 
-        // Step 2: Categorize
+      
         FileCategorizer categorizer = new FileCategorizer();
         Map<String, List<File>> categorizedFiles = categorizer.categorizeFiles(files);
 
-        // Step 3: Display categorized files
+       
         for (String category : categorizedFiles.keySet()) {
             System.out.println("\nCategory: " + category);
             for (File f : categorizedFiles.get(category)) {
@@ -33,7 +33,7 @@ public class Main {
             }
         }
 
-        // Step 4: Sort or Search options
+        
         FileSorter sorter = new FileSorter();
         FileSearcher searcher = new FileSearcher();
         FileOperations operations = new FileOperations();
@@ -50,16 +50,17 @@ public class Main {
 
             switch (choice) {
                 case 1:
-                    sorter.sortMenu(files);
+                    sorter.sortMenu(files, scanner);      
                     break;
                 case 2:
-                    searcher.searchMenu(files);
+                    searcher.searchMenu(files, scanner); 
                     break;
                 case 3:
-                    operations.manageFilesMenu(files);
+                    operations.manageFilesMenu(files, scanner); 
                     break;
                 case 4:
                     System.out.println("Exiting... Thank you!");
+                    scanner.close();  
                     return;
                 default:
                     System.out.println("Invalid option!");
